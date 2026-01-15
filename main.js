@@ -20,4 +20,3 @@ function creatWindow(){
 app.whenReady().then(()=>{
     creatWindow();  
 })
-app.on('will')
